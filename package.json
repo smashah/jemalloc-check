@@ -1,5 +1,12 @@
 {
   "name": "jemalloc-check",
+  "files": [
+    "bin/cli.js",
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "dist/**/*.js.map",
+    "dist/**/*.d.ts.map"
+  ],
   "version": "1.0.4",
   "description": "A simple Node.js package that checks if jemalloc is installed on the system.",
   "main": "./dist/index.js",
